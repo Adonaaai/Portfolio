@@ -1,0 +1,31 @@
+<!-- Shared layout for the Recife Nimbus and EcoPE case studies. -->
+<div class="sec sec--inner">
+  <p><a class="mono" href="{{backHref}}">← {{ui.backWork}}</a></p>
+
+  <article id="case-{{id}}" class="case" aria-labelledby="case-title-{{id}}">
+    <div class="case__num display" aria-hidden="true">{{index}}</div>
+    <div class="case__text">
+      <p class="mono tag">{{project.tag}}</p>
+      <h1 id="case-title-{{id}}" class="display case__name">{{project.name}}</h1>
+      <p class="case__summary">{{project.summary}}</p>
+      <dl class="case__dl">
+        <dt class="mono">{{project.problemTitle}}</dt>
+        <dd>{{project.problem}}</dd>
+        <dt class="mono">{{project.builtTitle}}</dt>
+        <dd>{{project.built}}</dd>
+        <dt class="mono">{{ui.role}}</dt>
+        <dd>{{project.roleText}}</dd>
+        <dt class="mono">{{ui.status}}</dt>
+        <dd class="status">{{project.status}}</dd>
+      </dl>
+      <h2 class="mono sub">{{project.factsTitle}}</h2>
+      <ul class="facts">
+        {{facts}}
+      </ul>
+      {{visitLink}}
+    </div>
+    <div class="case__photos">
+      {{photos}}
+    </div>
+  </article>
+</div>

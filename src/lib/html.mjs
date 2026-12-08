@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { posix } from 'node:path';
 import { languages, routes } from '../content/shared.mjs';
 
@@ -8,8 +9,8 @@ export function esc(value) {
 
 const voidTags = new Set(['img', 'meta', 'link']);
 
-// Template children can be other elements or plain text. Only this helper
-// creates trusted markup; copy and attribute values are always escaped.
+// Authored templates and generated elements are markup. Copy and attribute
+// values from the content dictionaries are escaped before they are inserted.
 class Element {
   constructor(html) {
     this.html = html;
@@ -20,6 +21,27 @@ class Element {
   }
 }
 
+function renderValue(value) {
+  if (value == null || value === false) return '';
+  return value instanceof Element ? String(value) : esc(value);
+}
+
+export function loadTemplate(name) {
+  const url = new URL(`../templates/${name}.html`, import.meta.url);
+  const source = readFileSync(url, 'utf8').trimEnd();
+  return (values) => new Element(source.replace(/(^[ \t]*)?{{\s*([a-z][\w.]*)\s*}}/gim, (_, indent = '', key) => {
+    const value = key.split('.').reduce((node, part) => node?.[part], values);
+    if (value === undefined) throw new Error(`Missing value for {{${key}}} in src/templates/${name}.html`);
+    const rendered = Array.isArray(value) ? value.map(renderValue).filter(Boolean).join('\n') : renderValue(value);
+    return rendered ? indent + rendered.replaceAll('\n', `\n${indent}`) : '';
+  }));
+}
+
+export function jsonLd(data) {
+  // Script content is raw text. Escaping "<" keeps the JSON inside the tag.
+  return new Element(`<script type="application/ld+json">${JSON.stringify(data).replaceAll('<', '\\u003c')}</script>`);
+}
+
 export function h(tag, { text, ...attributes } = {}, ...children) {
   const attrs = Object.entries(attributes)
     .filter(([, value]) => value != null && value !== false)
@@ -28,8 +50,7 @@ export function h(tag, { text, ...attributes } = {}, ...children) {
   if (voidTags.has(tag)) return new Element(`<${tag}${attrs}>`);
 
   const body = [text, ...children].flat(Infinity)
-    .filter((value) => value != null && value !== false)
-    .map((value) => value instanceof Element ? String(value) : esc(value))
+    .map(renderValue)
     .join('');
   return new Element(`<${tag}${attrs}>${body}</${tag}>`);
 }

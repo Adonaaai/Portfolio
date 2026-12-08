@@ -1,0 +1,22 @@
+<!-- Archive layout. The certificate and photo grids are filled from src/content/. -->
+<section id="archive" class="sec sec--inner" aria-labelledby="archive-title">
+  <header class="shead">
+    <p class="mono kicker">{{archive.kicker}}</p>
+    <h1 id="archive-title" class="display shead__title">{{archive.title}}</h1>
+    <p class="shead__intro">{{archive.intro}}</p>
+  </header>
+
+  <h2 id="certificates" class="mono sub">{{archive.certsTitle}}</h2>
+  <ul class="certs">
+    {{certificates}}
+  </ul>
+
+  <h2 id="gallery" class="mono sub">{{archive.photosTitle}}</h2>
+  <div class="filters" role="group" aria-label="{{ui.filterLabel}}" hidden>
+    {{filters}}
+  </div>
+  <p class="visually-hidden" aria-live="polite" data-photos-shown="{{ui.photosShown}}"></p>
+  <div class="gallery">
+    {{gallery}}
+  </div>
+</section>

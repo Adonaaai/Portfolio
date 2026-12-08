@@ -266,8 +266,23 @@ function countUp(el) {
   requestAnimationFrame(step);
 }
 
+function revealTechBadges() {
+  const lists = document.querySelectorAll('.tech__badges');
+  if (!lists.length || !('IntersectionObserver' in window)) return;
+  const observer = new IntersectionObserver((entries) => {
+    for (const { target, isIntersecting } of entries) {
+      if (!isIntersecting) continue;
+      target.classList.add('tech__badges--seen');
+      observer.unobserve(target);
+    }
+  }, { threshold: 0.15 });
+  lists.forEach((list) => observer.observe(list));
+}
+
 function setupMotion() {
-  if (reduce() || !canHover()) return;
+  if (reduce()) return;
+  revealTechBadges();
+  if (!canHover()) return;
   if (innerWidth > 960 && 'IntersectionObserver' in window) {
     const reveal = new IntersectionObserver((entries) => {
       for (const { target, isIntersecting } of entries) {
@@ -277,7 +292,7 @@ function setupMotion() {
         setTimeout(() => target.classList.remove('will-reveal', 'in'), 1100);
       }
     });
-    document.querySelectorAll('.case, .feature, .story, .xp__row, .tl__item, .cert, .tech__col, .skills li, .contact__list li, .gallery .ph, .stat')
+    document.querySelectorAll('.case, .feature, .story, .xp__row, .tl__item, .cert, .skills li, .contact__list li, .gallery .ph, .stat')
       .forEach((element, index) => {
         if (element.getBoundingClientRect().top < innerHeight * 0.9) return;
         element.style.setProperty('--d', `${(index % 4) * 70}ms`);

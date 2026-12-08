@@ -1,13 +1,13 @@
-import { h } from '../lib/html.mjs';
-import { layout, sectionHead } from '../lib/components.mjs';
+import { loadTemplate } from '../lib/html.mjs';
+import { layout } from '../lib/components.mjs';
 import { site } from '../content/shared.mjs';
+
+const notFoundTemplate = loadTemplate('not-found');
 
 export function notFoundPage(ctx) {
   const { t, routeHref } = ctx;
-  const { title, intro } = t('notFound');
-  return layout(ctx, { title: `${title} — ${site.name}`, description: intro },
-    h('section', { class: 'sec sec--inner halftone', 'aria-labelledby': 'not-found-title' },
-      sectionHead(t, 'notFound', 'not-found', 'h1'),
-      h('div', { class: 'page-actions' },
-        h('a', { class: 'btn btn--coral', href: routeHref('home'), text: t('ui.backHome') }))));
+  const page = t('notFound');
+  return layout(ctx, { title: `${page.title} — ${site.name}`, description: page.intro }, notFoundTemplate({
+    page, homeHref: routeHref('home'), homeLabel: t('ui.backHome')
+  }));
 }

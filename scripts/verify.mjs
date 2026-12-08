@@ -18,20 +18,26 @@ async function outputFiles(root, folder = '') {
   return files;
 }
 
-// Audits markup emitted by this generator, whose attribute values are double-quoted.
-function htmlReferences(html) {
+function inspectHtml(html) {
+  const ids = [];
   const refs = [];
-  for (const tag of html.matchAll(/<(?:a|img|link|script|meta)\s[^>]+>/g)) {
-    for (const match of tag[0].matchAll(/\s(?:href|src)="([^"]+)"/g)) refs.push(unescape(match[1]));
-    for (const match of tag[0].matchAll(/\ssrcset="([^"]+)"/g)) {
-      for (const variant of match[1].split(',')) refs.push(unescape(variant.trim().split(/\s+/)[0]));
+  const markup = html.replace(/<!--[\s\S]*?-->/g, '');
+  for (const [, tag, attributes] of markup.matchAll(/<([a-z][\w:-]*)(?=[\s/>])((?:[^"'<>]|"[^"]*"|'[^']*')*)>/gi)) {
+    const attrs = new Map();
+    for (const [, name, double, single, bare] of attributes.matchAll(/\s([\w:.-]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'=<>`]+)))?/g)) {
+      const key = name.toLowerCase();
+      if (!attrs.has(key)) attrs.set(key, unescape(double ?? single ?? bare ?? ''));
     }
-    if (/\s(?:name|property)="(?:og:url|og:image|twitter:image)"/.test(tag[0])) {
-      const content = tag[0].match(/\scontent="([^"]+)"/);
-      if (content) refs.push(unescape(content[1]));
+    if (attrs.has('id')) ids.push(attrs.get('id'));
+    refs.push(attrs.get('href'), attrs.get('src'));
+    if (attrs.has('srcset')) {
+      for (const variant of attrs.get('srcset').split(',')) refs.push(variant.trim().split(/\s+/)[0]);
+    }
+    if (tag.toLowerCase() === 'meta' && ['og:url', 'og:image', 'twitter:image'].includes(attrs.get('property') ?? attrs.get('name'))) {
+      refs.push(attrs.get('content'));
     }
   }
-  return refs;
+  return { ids, refs: refs.filter(Boolean) };
 }
 
 function registryReferences(registry) {
@@ -50,16 +56,16 @@ export async function verifyOutput(root, siteUrl) {
   for (const name of files.keys()) {
     if (!name.endsWith('.html')) continue;
     const text = await read(name);
+    const { ids: occurrences, refs } = inspectHtml(text);
     const ids = new Set();
-    for (const [, id] of text.matchAll(/<[a-z][^>]*\sid="([^"]+)"/g)) {
-      const value = unescape(id);
-      if (ids.has(value)) errors.add(`${name}: duplicate ID ${value}`);
-      ids.add(value);
+    for (const id of occurrences) {
+      if (ids.has(id)) errors.add(`${name}: duplicate ID ${id}`);
+      ids.add(id);
     }
     for (const term of excluded) {
       if (term.test(text)) errors.add(`${name}: excluded term (${term})`);
     }
-    html.set(name, { text, ids });
+    html.set(name, { refs, ids });
   }
 
   function check(name, references) {
@@ -88,7 +94,7 @@ export async function verifyOutput(root, siteUrl) {
     }
   }
 
-  for (const [name, { text }] of html) check(name, htmlReferences(text));
+  for (const [name, { refs }] of html) check(name, refs);
   for (const name of files.keys()) {
     if (!name.endsWith('.css')) continue;
     const text = await read(name);

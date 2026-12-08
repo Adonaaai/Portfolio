@@ -1,9 +1,9 @@
 export const en = {
   "meta": {
-    "title": "Adonai Castro — Social impact developer",
+    "title": "Adonai Castro — Junior Full-Stack Developer",
     "description": "Student and developer from Pernambuco, Brazil. Digital platforms, research and digital citizenship: Recife Nimbus, EcoPE and research at EXPOTEC Camaragibe.",
-    "jobTitle": "Social impact developer",
-    "knowsAbout": ["Web development", "Digital citizenship", "Climate resilience"],
+    "jobTitle": "Junior Full-Stack Developer",
+    "knowsAbout": ["Web development", "Innovation", "Social impact"],
     "socialImageAlt": "Adonai Castro's portfolio card with a coral and cyan portrait and the location Recife, Pernambuco."
   },
   "ui": {
@@ -26,8 +26,6 @@ export const en = {
     "period": "Period",
     "issuer": "Issued by",
     "date": "Date",
-    "footer": "Local roots, global connections.",
-    "backTop": "Back to top",
     "externalNote": "opens in a new tab",
     "zoom": "Enlarge photo",
     "prevPhoto": "Previous photo",
@@ -53,38 +51,36 @@ export const en = {
     "journey": "Journey",
     "experience": "Experience",
     "archive": "Archive",
-    "tech": "Tech",
+    "tech": "Tech Stack",
     "contact": "Contact"
   },
   "hero": {
-    "coords": "Recife, Pernambuco, Brazil — 8.05°S 34.88°W",
+    "coords": "Recife, Pernambuco, Brazil",
     "firstName": "ADONAI",
     "lastName": "CASTRO",
-    "role": "Social impact developer · Full-stack · Digital citizenship",
-    "lead": "Public-school student in Pernambuco, Brazil. I build digital platforms for real problems — climate, waste, public services — and I am looking for academic and professional connections beyond Brazil.",
-    "ctaWork": "See the work",
-    "ctaContact": "Get in touch",
+    "role": "Junior Full-Stack Developer | Innovation | Social Impact",
+    "lead": "I'm a public school student in Pernambuco. I build digital platforms to solve real problems and seek academic and professional connections beyond Brazil.",
     "motto": "Local roots. Global connections.",
     "portraitAlt": "Portrait of Adonai Castro in coral and cyan duotone."
   },
   "work": {
     "kicker": "02 — Selected work",
     "title": "Two systems, two real problems",
-    "intro": "Platforms born from research, listening and short deadlines. In both, I led development and coordinated the team.",
+    "intro": "Both platforms grew out of research and listening. I led development and coordinated the team on each project.",
     "nimbus": {
       "name": "Recife Nimbus",
       "tag": "Climate resilience · Digital citizenship",
-      "summary": "A social-impact platform on climate resilience and digital citizenship, created in response to flooding and environmental inequality across the Recife Metropolitan Region.",
+      "summary": "A social-impact project focused on climate resilience and digital citizenship, created in response to flooding and environmental inequality in the Recife Metropolitan Region.",
       "problemTitle": "The problem",
       "problem": "Environmental inequality, environmental racism and flooding that hit some communities in the Recife Metropolitan Region far harder than others. The research behind MOSTRACAF 2026 investigated this climate inequality.",
       "builtTitle": "The digital response",
       "built": "I developed and publicly launched the platform as a proposed response to flooding, turning the research into a tool anyone can reach.",
-      "roleText": "Responsible for technical development and for coordinating the team, with the support of our academic advisor. I organized activities and represented the project in meetings with other institutions.",
+      "roleText": "I led technical development and coordinated the team with support from our advisor. I organized activities and represented the project in meetings with other institutions.",
       "status": "Live",
       "factsTitle": "Along the way",
       "facts": [
         "MOSTRACAF 2026 — research and project presentation.",
-        "Festival Ribeirinhos do Rio Jaboatão — presented to the people of Jaboatão dos Guararapes, after I helped build the link with Instituto Decodifica and the Jaboatão dos Guararapes Environmental Commission (CAJG).",
+        "Festival Ribeirinhos do Rio Jaboatão — presented to residents of Dois Carneiros, a community in Jaboatão dos Guararapes, through connections with Instituto Decodifica and the Jaboatão dos Guararapes Environmental Commission (CAJG).",
         "32nd Ciência Jovem — presented in the High School category in Caruaru.",
         "Press — interviews and coverage with Rede Globo and Rádio Jornal."
       ]
@@ -96,13 +92,13 @@ export const en = {
       "problemTitle": "The problem",
       "problem": "Improper waste disposal, and the difficulty of knowing where a collection point is and what it accepts.",
       "builtTitle": "The digital response",
-      "built": "An MVP built in two weeks during the Maratona DevImpacto 2026 selection: find the right collection point and the right destination for each kind of waste.",
+      "built": "We built the MVP during the Maratona DevImpacto 2026 selection round, meeting the competition's two-week deadline. It helps people find the right collection point for each type of waste.",
       "roleText": "Developer and team leader, coordinating the MVP within the two-week selection window.",
       "status": "Active",
       "factsTitle": "Along the way",
       "facts": [
         "Qualified to represent GRE Metropolitana Sul at Maratona DevImpacto.",
-        "Finalist, and 3rd place among 16 teams at the Pitch Day on October 30, 2026, at CESAR Moinho.",
+        "We reached the finals and placed third among teams representing 16 regional education offices (GREs) in Pernambuco at Pitch Day on October 30, 2026, at CESAR Moinho.",
         "REC'n'Play 2026 — invited to present EcoPE on November 13, 2026, at CESAR Tiradentes."
       ]
     }
@@ -155,7 +151,7 @@ export const en = {
       "devimpacto": {
         "date": "Oct 30, 2026",
         "title": "Maratona DevImpacto",
-        "text": "EcoPE placed 3rd among 16 finalist teams."
+        "text": "EcoPE placed third among finalists representing 16 regional education offices (GREs)."
       },
       "recnplay": {
         "date": "Nov 13, 2026",
@@ -181,7 +177,7 @@ export const en = {
       "florescendo": {
         "meta": "2025–2026 · CESAR School",
         "name": "Florescendo Talentos",
-        "text": "A 560-hour technical development program, part of TrilhaTec. My introduction to programming and web development — an entry point into the tech ecosystem, not the limit of my education. I kept studying full-stack on my own afterwards."
+        "text": "A 560-hour technical development program, part of TrilhaTec. It introduced me to programming and web development and gave me a starting point in technology. While finishing the course, I kept studying TypeScript, PostgreSQL, widely used frameworks and software development principles on my own."
       },
       "mostracaf": {
         "meta": "2026 · EREM Prof. Carlos Frederico do Rêgo Maciel",
@@ -191,22 +187,22 @@ export const en = {
       "devimpacto": {
         "meta": "2026 · Maratona DevImpacto",
         "name": "Maratona DevImpacto",
-        "text": "An intensive innovation challenge: an MVP in two weeks. I developed EcoPE and led the team. We qualified to represent GRE Metropolitana Sul, reached the Pitch Day among 16 finalists and finished 3rd."
+        "text": "An intensive innovation challenge: build an MVP in two weeks. I developed EcoPE and led the team. We qualified to represent GRE Metropolitana Sul and took third place at Pitch Day, where 16 regional education offices were represented."
       },
       "recnplay": {
         "meta": "Nov 13, 2026 · CESAR Tiradentes",
         "name": "REC'n'Play 2026",
-        "text": "Invited after the Maratona DevImpacto result, we presented EcoPE at one of Brazil's largest free festivals of innovation, technology and creativity."
+        "text": "After our result at Maratona DevImpacto, we were invited to present EcoPE at REC'n'Play, Brazil's largest free festival for innovation, technology and creativity."
       },
       "ribeirinhos": {
         "meta": "Nov 28, 2026 · Jaboatão dos Guararapes",
         "name": "Festival Ribeirinhos do Rio Jaboatão",
-        "text": "In meetings with Instituto Decodifica, I helped connect Recife Nimbus with the Jaboatão dos Guararapes Environmental Commission (CAJG). The invitation to present to residents took the project beyond school, to a community directly affected by environmental disasters."
+        "text": "In meetings with Instituto Decodifica, we connected Recife Nimbus with the Jaboatão dos Guararapes Environmental Commission (CAJG). We were invited to present at the first Festival Ribeirinhos do Rio Jaboatão, bringing the work beyond our school to a community directly affected by environmental disasters."
       },
       "cienciajovem": {
         "meta": "Dec 1–3, 2026 · Caruaru, PE · High School",
         "name": "32nd Ciência Jovem",
-        "text": "Recife Nimbus qualified through our school for the High School category and was presented at the 32nd Ciência Jovem, at Armazém da Criatividade in Caruaru. Organized by the Pernambuco state government through SECTI-PE and Espaço Ciência, it was the first edition of the fair held outside metropolitan Recife."
+        "text": "We submitted Recife Nimbus to the 32nd Ciência Jovem at Armazém da Criatividade in Caruaru and qualified for the High School category. Organized by the Pernambuco state government through SECTI-PE and Espaço Ciência, it was the first edition of the fair held outside metropolitan Recife."
       },
       "monitoria": {
         "meta": "2026 · Monitoria PE program",
@@ -247,7 +243,7 @@ export const en = {
   "archive": {
     "kicker": "06 — Archive",
     "title": "Certificates and documents",
-    "intro": "Documents live here, off the front page. Sensitive personal data (tax ID, national ID, student numbers, addresses) is masked in previews; name, event, dates, workload and issuing institution stay visible.",
+    "intro": "This archive brings together certificate previews and photos from science fairs, presentations and community activities in Pernambuco.",
     "photosTitle": "Photo record",
     "certsTitle": "Certificates",
     "items": {
@@ -286,70 +282,14 @@ export const en = {
     }
   },
   "tech": {
-    "kicker": "07 — Technical interests",
-    "title": "What I use and what I am learning",
-    "intro": "An honest list: what I have shipped, what I am studying now, and what draws me in.",
-    "groups": [
-      {
-        "name": "In use",
-        "items": [
-          {
-            "name": "Semantic HTML, SEO and accessibility",
-            "note": "HTML 01 (70 h) and Advanced HTML: SEO, Optimization and Web Accessibility (70 h)"
-          },
-          {
-            "name": "Responsive CSS (Flexbox and Grid)",
-            "note": "Essential CSS (70 h) and Advanced CSS: Responsive Design with Flexbox and Grid (70 h)"
-          },
-          {
-            "name": "JavaScript",
-            "note": "JavaScript 01: Fundamentals (35 h)"
-          },
-          {
-            "name": "Programming logic",
-            "note": "Mathematical and Programming Logic (70 h)"
-          }
-        ]
-      },
-      {
-        "name": "Studying",
-        "items": [
-          {
-            "name": "TypeScript",
-            "note": "Independent study after Florescendo Talentos"
-          },
-          {
-            "name": "PostgreSQL",
-            "note": "Independent study after Florescendo Talentos"
-          },
-          {
-            "name": "Modern full-stack development",
-            "note": "Focus of my independent studies: digital platforms and practical applications"
-          }
-        ]
-      },
-      {
-        "name": "Interests",
-        "items": [
-          {
-            "name": "Digital public services",
-            "note": "Motivation since the first year of high school: technology for people who get overlooked"
-          },
-          {
-            "name": "Climate resilience",
-            "note": "Recife Nimbus: flooding and environmental inequality in the Recife Metropolitan Region"
-          },
-          {
-            "name": "Secure, scalable platforms",
-            "note": "Mission: connect resources to the people who need them"
-          },
-          {
-            "name": "Education and inclusion",
-            "note": "Monitoria PE: about 34 students supported in math"
-          }
-        ]
-      }
-    ]
+    "kicker": "07 — Technologies",
+    "title": "My tech stack",
+    "intro": "The languages and tools I use in my projects and continue to explore, from interface to deployment.",
+    "groups": {
+      "frontend": "Frontend & Styling",
+      "backend": "Backend & Database",
+      "tools": "DevOps & Tools"
+    }
   },
   "contact": {
     "kicker": "08 — Contact",
@@ -362,29 +302,32 @@ export const en = {
     "legacy": "I want to measure my legacy by how many lives genuinely improved because of something I helped create — and to show other public-school students that they can take part in innovation too."
   },
   "photos": {
+    "nimbusPlataforma": "Recife Nimbus homepage introducing the flood monitoring project.",
     "nimbusApresentacao": "Recife Nimbus presentation at MOSTRACAF",
     "nimbusEquipe": "The Recife Nimbus team at MOSTRACAF",
     "adonaiMostracaf": "Adonai at MOSTRACAF",
-    "ribeirinhos01": "Adonai at Festival Ribeirinhos do Rio Jaboatão",
+    "ribeirinhos01": "Adonai and Luan beside the Recife Nimbus poster at Festival Ribeirinhos do Rio Jaboatão",
     "ribeirinhosLuan": "Adonai and Luan at Festival Ribeirinhos do Rio Jaboatão",
     "ribeirinhosAmbiente": "The atmosphere at Festival Ribeirinhos do Rio Jaboatão",
     "globo": "Interview with Rede Globo",
+    "ecopePlataforma": "EcoPE interface with address search, a material filter, and a map.",
     "devimpactoApresentando": "Adonai presenting EcoPE at Maratona DevImpacto",
-    "devimpactoEquipe": "The EcoPE team, 3rd place at Maratona DevImpacto",
+    "devimpactoEquipe": "The EcoPE team with their third-place awards at Maratona DevImpacto’s Pitch Day",
     "devimpactoPodio": "The Maratona DevImpacto podium",
     "recnplayEquipe": "The EcoPE team at REC'n'Play",
     "recnplayAmbiente": "The atmosphere at REC'n'Play",
-    "adonaiRecnplay": "Adonai at REC'n'Play",
+    "adonaiRecnplay": "Adonai holding the Maratona DevImpacto trophy at REC'n'Play",
     "expotecEquipe": "The team at EXPOTEC Camaragibe",
     "expotecPodio": "High School awards at EXPOTEC Camaragibe",
     "monitoria01": "Math tutoring session, 1",
     "monitoria02": "Math tutoring session, 2",
     "monitoria03": "Math tutoring session, 3",
     "cienciaJovemEquipe": "Recife Nimbus team at the 32nd Ciência Jovem booth",
-    "cienciaJovemBandeiras": "Recife Nimbus representatives holding flags at the 32nd Ciência Jovem",
+    "cienciaJovemBandeiras": "Recife Nimbus representatives holding Camaragibe flags at the 32nd Ciência Jovem",
     "cienciaJovemPortoDigital": "Recife Nimbus team members in front of Porto Digital"
   },
   "photoInfo": {
+    "nimbusPlataforma": "Recife Nimbus · Flood monitoring and community",
     "nimbusApresentacao": "MOSTRACAF 2026 · EREM Carlos Frederico do Rêgo Maciel",
     "nimbusEquipe": "MOSTRACAF 2026 · EREM Carlos Frederico do Rêgo Maciel",
     "adonaiMostracaf": "MOSTRACAF 2026 · presenting Recife Nimbus",
@@ -392,8 +335,9 @@ export const en = {
     "ribeirinhosLuan": "Festival Ribeirinhos · Nov 28, 2026 · Dois Carneiros, Jaboatão",
     "ribeirinhosAmbiente": "Festival Ribeirinhos · Nov 28, 2026 · Dois Carneiros, Jaboatão",
     "globo": "Press · Rede Globo · about Recife Nimbus",
+    "ecopePlataforma": "Home screen of the EcoPE waste collection platform",
     "devimpactoApresentando": "Pitch Day · Oct 30, 2026 · CESAR Moinho",
-    "devimpactoEquipe": "Pitch Day · Oct 30, 2026 · 3rd place among 16 teams",
+    "devimpactoEquipe": "Pitch Day · Oct 30, 2026 · 3rd place among 16 GREs",
     "devimpactoPodio": "Pitch Day · Oct 30, 2026 · EcoPE 3rd (GRE Metropolitana Sul)",
     "recnplayEquipe": "REC'n'Play · Nov 13, 2026 · CESAR Tiradentes",
     "recnplayAmbiente": "REC'n'Play · Nov 13, 2026 · CESAR Tiradentes",
@@ -413,7 +357,7 @@ export const en = {
       "info": "Florescendo Talentos · CESAR School / TrilhaTec"
     },
     "place": {
-      "label": "place among 16 teams",
+      "label": "place among 16 GREs",
       "value": "3rd / 16",
       "info": "EcoPE at the Maratona DevImpacto Pitch Day · Oct 30, 2026"
     },

@@ -1,0 +1,35 @@
+<!doctype html>
+<!-- Edit the visible page markup in src/templates/. -->
+<html lang="{{locale}}">
+<head>
+  {{head}}
+</head>
+<body id="top" data-route="{{routeKey}}" data-language="{{lang}}">
+  <a class="skip" href="#app">{{ui.skip}}</a>
+  <div id="progress" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="{{brandHref}}" aria-label="{{site.name}}">AC</a>
+      <nav id="nav" class="nav" aria-label="{{ui.mainNav}}">
+        {{navLinks}}
+      </nav>
+      <div class="lang" role="group" aria-label="{{ui.langLabel}}">
+        {{languageLinks}}
+      </div>
+      <button class="menu-btn mono" type="button" aria-controls="nav" aria-expanded="false"
+              data-open-label="{{ui.menu}}" data-close-label="{{ui.closeMenu}}" hidden>
+        <span class="menu-btn__icon" aria-hidden="true"></span><span>{{ui.menu}}</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1">
+    {{content}}
+  </main>
+
+  <footer class="site-footer">
+    <p class="mono">© {{site.year}} {{site.name}}</p>
+  </footer>
+  {{dialogs}}
+</body>
+</html>

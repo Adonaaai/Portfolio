@@ -1,8 +1,9 @@
-import { h, esc } from './html.mjs';
+import { h, esc, jsonLd, loadTemplate } from './html.mjs';
 import { CERTIFICATES, LINKS, PHOTOS, SECTIONS, languages, routes, site } from '../content/shared.mjs';
 
 const locales = { pt: 'pt_BR', en: 'en_US' };
 const latinFonts = ['anton-latin-400-normal', 'archivo-latin-wght-normal', 'jetbrains-mono-latin-wght-normal'];
+const layoutTemplate = loadTemplate('layout');
 
 function head(ctx, { title, description, structuredData }) {
   const { lang, routeKey, t, asset, absolute } = ctx;
@@ -57,17 +58,15 @@ function head(ctx, { title, description, structuredData }) {
     h('link', { rel: 'stylesheet', href: asset('css/main.css') }),
     h('script', { defer: true, src: asset('js/main.js') })
   ];
-  if (structuredData) {
-    // JSON in a script element is parsed as raw text; escape "<" to keep it inside the element.
-    nodes.push(`<script type="application/ld+json">${JSON.stringify(structuredData).replaceAll('<', '\\u003c')}</script>`);
-  }
-  return nodes.join('\n  ');
+  if (structuredData) nodes.push(jsonLd(structuredData));
+  return nodes;
 }
 
-function header({ lang, routeKey, routeHref, t }) {
+function navigation({ lang, routeKey, routeHref, t }) {
   const isHome = routeKey === 'home';
-  const nav = h('nav', { id: 'nav', class: 'nav', 'aria-label': t('ui.mainNav') },
-    SECTIONS.map((id) => {
+  return {
+    brandHref: isHome ? '#top' : routeHref('home'),
+    navLinks: SECTIONS.map((id) => {
       const isArchive = id === 'archive';
       const href = isArchive ? routeHref('archive') : isHome ? `#${id}` : routeHref('home', lang, id);
       return h('a', {
@@ -75,42 +74,28 @@ function header({ lang, routeKey, routeHref, t }) {
         'aria-current': isArchive && routeKey === 'archive' ? 'page' : null,
         text: t(`nav.${id}`)
       });
-    }));
-  return h('header', { class: 'site-header' },
-    h('div', { class: 'bar' },
-      h('a', { class: 'brand', href: isHome ? '#top' : routeHref('home'), 'aria-label': site.name, text: 'AC' }),
-      nav,
-      h('div', { class: 'lang', role: 'group', 'aria-label': t('ui.langLabel') },
-        Object.entries(languages).map(([code, locale]) => h('a', {
-          class: 'lang__btn mono', href: routeHref(routeKey, code), lang: locale, hreflang: locale,
-          'data-language': code, 'aria-current': lang === code ? 'page' : null,
-          'aria-label': code === 'pt' ? 'Português' : 'English', text: code.toUpperCase()
-        }))),
-      h('button', {
-        class: 'menu-btn mono', type: 'button', 'aria-controls': 'nav', 'aria-expanded': 'false',
-        'data-open-label': t('ui.menu'), 'data-close-label': t('ui.closeMenu'), hidden: true
-      }, h('span', { class: 'menu-btn__icon', 'aria-hidden': 'true' }), h('span', { text: t('ui.menu') }))));
+    }),
+    languageLinks: Object.entries(languages).map(([code, locale]) => h('a', {
+      class: 'lang__btn mono', href: routeHref(routeKey, code), lang: locale, hreflang: locale,
+      'data-language': code, 'aria-current': lang === code ? 'page' : null,
+      'aria-label': code === 'pt' ? 'Português' : 'English', text: code.toUpperCase()
+    }))
+  };
 }
 
-export function layout(ctx, meta, ...content) {
+export function layout(ctx, meta, content) {
   const { lang, routeKey, t } = ctx;
-  const body = h('body', { id: 'top', 'data-route': routeKey, 'data-language': lang },
-    h('a', { class: 'skip', href: '#app', text: t('ui.skip') }),
-    h('div', { id: 'progress', 'aria-hidden': 'true' }),
-    header(ctx),
-    h('main', { id: 'app', tabindex: '-1' }, content),
-    h('footer', { class: 'site-footer' },
-      h('p', { class: 'mono', text: `© ${site.year} ${site.name} · ${t('ui.footer')}` }),
-      h('a', { class: 'mono', href: '#top', text: t('ui.backTop') })),
-    dialogs(ctx));
-  return `<!doctype html>\n<html lang="${languages[lang]}">\n<head>\n  ${head(ctx, meta)}\n</head>\n${body}\n</html>\n`;
+  return `${layoutTemplate({
+    ...navigation(ctx), locale: languages[lang], lang, routeKey, site,
+    ui: t('ui'), head: head(ctx, meta), content, dialogs: dialogs(ctx)
+  })}\n`;
 }
 
-export function sectionHead(t, namespace, id, heading = 'h2') {
+export function sectionHead(t, namespace, id) {
   const section = t(namespace);
   return h('header', { class: 'shead' },
     h('p', { class: 'mono kicker', text: section.kicker }),
-    h(heading, { id: `${id}-title`, class: 'display shead__title', text: section.title }),
+    h('h2', { id: `${id}-title`, class: 'display shead__title', text: section.title }),
     section.intro && h('p', { class: 'shead__intro', text: section.intro }));
 }
 

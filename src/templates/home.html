@@ -1,0 +1,113 @@
+<!-- Homepage layout for both languages. The build fills the placeholders from src/content/. -->
+<section class="hero halftone" aria-labelledby="hero-title">
+  <div class="hero__inner">
+    <div class="hero__message">
+      <p class="mono hero__coords">{{hero.coords}}</p>
+      <h1 id="hero-title" class="display hero__title" aria-label="{{hero.firstName}} {{hero.lastName}}">
+        <span class="misreg" data-text="{{hero.firstName}}">{{hero.firstName}}</span>
+        <span class="misreg misreg--b" data-text="{{hero.lastName}}">{{hero.lastName}}</span>
+      </h1>
+      <div class="hero__copy">
+        <p class="hero__role mono">{{hero.role}}</p>
+        <p class="hero__lead">{{hero.lead}}</p>
+      </div>
+    </div>
+    <figure class="portrait">
+      <img src="{{portrait.src}}" alt="{{hero.portraitAlt}}" width="{{portrait.width}}" height="{{portrait.height}}"
+           decoding="async" fetchpriority="high">
+    </figure>
+    <p class="hero__motto display">{{hero.motto}}</p>
+  </div>
+</section>
+
+<section class="stats" aria-label="{{summaryLabel}}">
+  {{stats}}
+</section>
+
+<section id="work" class="sec" aria-labelledby="work-title">
+  {{workHeading}}
+  {{projectCards}}
+</section>
+
+<section id="research" class="sec sec--paper" aria-labelledby="research-title">
+  {{researchHeading}}
+  <article class="feature">
+    <p class="mono tag">{{expotec.label}} · {{expotec.name}} · {{expotecDate}}</p>
+    <h3 class="display feature__title">{{expotec.researchTitle}}</h3>
+    <div class="feature__grid">
+      <div>
+        <dl class="feature__dl">
+          <div class="rrow">
+            <dt class="mono">{{expotec.topicLabel}}</dt>
+            <dd>{{expotec.topic}}</dd>
+          </div>
+          <div class="rrow">
+            <dt class="mono">{{expotec.contextLabel}}</dt>
+            <dd>{{expotec.context}}</dd>
+          </div>
+          <div class="rrow">
+            <dt class="mono">{{expotec.roleLabel}}</dt>
+            <dd>{{expotec.role}}</dd>
+          </div>
+          <div class="rrow">
+            <dt class="mono">{{expotec.experienceLabel}}</dt>
+            <dd>{{expotec.experience}}</dd>
+          </div>
+        </dl>
+        {{researchCertificate}}
+      </div>
+      <div class="feature__photos">
+        {{researchPhotos}}
+      </div>
+    </div>
+  </article>
+</section>
+
+<section id="journey" class="sec" aria-labelledby="journey-title">
+  {{journeyHeading}}
+  <div class="story">
+    <div class="story__text">
+      {{journeyParagraphs}}
+    </div>
+    <blockquote class="display pull">{{journey.pullquote}}</blockquote>
+  </div>
+  <h3 class="mono sub">{{journey.timelineTitle}}</h3>
+  <ol class="tl">
+    {{milestones}}
+  </ol>
+</section>
+
+<section id="experience" class="sec sec--paper" aria-labelledby="experience-title">
+  {{experienceHeading}}
+  <ul class="xp">
+    {{experiences}}
+  </ul>
+  <h3 class="mono sub">{{skillsTitle}}</h3>
+  <ul class="skills">
+    {{skills}}
+  </ul>
+</section>
+
+<section id="archive" class="sec" aria-labelledby="archive-title">
+  {{archiveHeading}}
+  <div class="page-actions">
+    <a class="btn" href="{{certificateUrl}}">{{archive.certsTitle}}</a>
+    <a class="btn" href="{{galleryUrl}}">{{archive.photosTitle}}</a>
+  </div>
+</section>
+
+<section id="tech" class="sec sec--paper" aria-labelledby="tech-title">
+  {{techHeading}}
+  <div class="tech">
+    {{techGroups}}
+  </div>
+</section>
+
+<section id="contact" class="sec halftone" aria-labelledby="contact-title">
+  {{contactHeading}}
+  <p class="contact__lead">{{contact.lead}}</p>
+  <ul class="contact__list">
+    {{contactLinks}}
+  </ul>
+  <p class="contact__legacy">{{contact.legacy}}</p>
+</section>

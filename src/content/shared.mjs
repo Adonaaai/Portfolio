@@ -1,5 +1,5 @@
 export const site = {
-  url: 'https://adonaaai.github.io/Adonai-Castro-Portfolio-Ciencia-Jovem/',
+  url: 'https://adonaaai.github.io/Portfolio/',
   name: 'Adonai Castro',
   year: 2026,
   city: 'Recife',
@@ -43,6 +43,7 @@ function photo(stem, group, size, width, height, widths) {
 }
 
 export const PHOTOS = {
+  nimbusPlataforma: photo('nimbus/plataforma', 'nimbus', 'w', 1600, 1000, [800, 1200, 1600]),
   nimbusApresentacao: photo('nimbus/apresentacaoRecifeNimbusMostracaf', 'nimbus', 'w', 1600, 1200, [480, 900, 1600]),
   nimbusEquipe: photo('nimbus/equipeRecifeNimbusMostracaf', 'nimbus', 's', 1600, 1200, [480, 900, 1600]),
   adonaiMostracaf: photo('nimbus/adonaiMostracaf', 'nimbus', 't', 1200, 1600, [480, 900, 1200]),
@@ -53,6 +54,7 @@ export const PHOTOS = {
   cienciaJovemBandeiras: photo('cienciajovem/bandeirasCienciaJovem', 'nimbus', 't', 960, 1280, [480, 960]),
   cienciaJovemPortoDigital: photo('cienciajovem/equipeCienciaJovemPortoDigital', 'nimbus', 't', 1200, 1600, [480, 900, 1200]),
   globo: photo('midia/adonaiEntrevistaComGlobo', 'nimbus', 't', 1350, 1800, [480, 900, 1350]),
+  ecopePlataforma: photo('ecope/plataforma', 'ecope', 'w', 1600, 1000, [800, 1200, 1600]),
   devimpactoApresentando: photo('ecope/adonaiApresentandoMaratonaDevImpacto', 'ecope', 'w', 1800, 1200, [480, 900, 1800]),
   devimpactoEquipe: photo('ecope/equipeEcoPETerceiroLugarMaratonaDevImpacto', 'ecope', 's', 1800, 1200, [480, 900, 1800]),
   devimpactoPodio: photo('ecope/podioMaratonaDevImpacto', 'ecope', 't', 1800, 1200, [480, 900, 1800]),
@@ -72,12 +74,14 @@ export const PROJECTS = [
     id: 'nimbus',
     index: '01',
     url: LINKS.nimbus,
+    screenshot: 'nimbusPlataforma',
     photos: ['nimbusApresentacao', 'adonaiMostracaf', 'ribeirinhos01', 'cienciaJovemEquipe']
   },
   {
     id: 'ecope',
     index: '02',
     url: null,
+    screenshot: 'ecopePlataforma',
     photos: ['devimpactoApresentando', 'devimpactoEquipe', 'recnplayEquipe']
   }
 ];
@@ -92,9 +96,9 @@ export const TIMELINE = [
   { id: 'florescendo', photos: [] },
   { id: 'expotec', photos: ['expotecEquipe'] },
   { id: 'mostracaf', photos: ['nimbusEquipe'] },
-  { id: 'devimpacto', photos: ['devimpactoPodio'] },
-  { id: 'recnplay', photos: ['recnplayAmbiente'] },
-  { id: 'ribeirinhos', photos: ['ribeirinhosLuan'] },
+  { id: 'devimpacto', photos: ['devimpactoEquipe'] },
+  { id: 'recnplay', photos: ['adonaiRecnplay'] },
+  { id: 'ribeirinhos', photos: ['ribeirinhos01'] },
   { id: 'cienciajovem', photos: ['cienciaJovemBandeiras'] }
 ];
 
@@ -107,7 +111,6 @@ export const EXPERIENCES = [
   { id: 'cienciajovem', photos: ['cienciaJovemEquipe', 'cienciaJovemBandeiras', 'cienciaJovemPortoDigital'] },
   { id: 'monitoria', photos: ['monitoria01', 'monitoria02', 'monitoria03'] },
   { id: 'midia', photos: ['globo'] },
-  { id: 'impacthub', photos: [] }
 ];
 
 // Certificate titles and issuers live in each language's archive.items.
@@ -137,3 +140,28 @@ export const STATS = [
 ];
 
 export const FILTERS = ['all', 'nimbus', 'ecope', 'research', 'school'];
+
+// Tech Stack from the GitHub profile README (Adonaaai/adonaaai).
+export const TECH_STACK = {
+  frontend: [
+    { name: 'JavaScript', icon: 'javascript' },
+    { name: 'TypeScript', icon: 'typescript' },
+    { name: 'HTML', icon: 'html5' },
+    { name: 'CSS', icon: 'css3' },
+    { name: 'Tailwind CSS', icon: 'tailwindcss' },
+    { name: 'React', icon: 'react' }
+  ],
+  backend: [
+    { name: 'Node.js', icon: 'nodedotjs' },
+    { name: 'Prisma', icon: 'prisma' },
+    { name: 'PostgreSQL', icon: 'postgresql' },
+    { name: 'JWT', icon: 'jsonwebtokens' }
+  ],
+  tools: [
+    { name: 'Docker', icon: 'docker' },
+    { name: 'Linux', icon: 'linux' },
+    { name: 'Git', icon: 'git' },
+    { name: 'GitHub', icon: 'github' },
+    { name: 'VS Code', icon: 'visualstudiocode' }
+  ]
+};

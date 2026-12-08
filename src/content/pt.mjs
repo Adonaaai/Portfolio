@@ -1,9 +1,9 @@
 export const pt = {
   "meta": {
-    "title": "Adonai Castro — Desenvolvedor de impacto social",
+    "title": "Adonai Castro — Desenvolvedor Full Stack Jr",
     "description": "Estudante e desenvolvedor de Pernambuco. Plataformas digitais, pesquisa e cidadania digital: Recife Nimbus, EcoPE e pesquisa na EXPOTEC Camaragibe.",
-    "jobTitle": "Desenvolvedor de impacto social",
-    "knowsAbout": ["Desenvolvimento web", "Cidadania digital", "Resiliência climática"],
+    "jobTitle": "Desenvolvedor Full Stack Jr",
+    "knowsAbout": ["Desenvolvimento web", "Inovação", "Impacto Social"],
     "socialImageAlt": "Cartão do portfólio de Adonai Castro, com retrato em coral e ciano e a indicação Recife, Pernambuco."
   },
   "ui": {
@@ -26,8 +26,6 @@ export const pt = {
     "period": "Período",
     "issuer": "Emissor",
     "date": "Data",
-    "footer": "Raízes locais, conexões globais.",
-    "backTop": "Voltar ao topo",
     "externalNote": "abre em nova aba",
     "zoom": "Ampliar foto",
     "prevPhoto": "Foto anterior",
@@ -53,38 +51,36 @@ export const pt = {
     "journey": "Trajetória",
     "experience": "Experiências",
     "archive": "Arquivo",
-    "tech": "Técnica",
+    "tech": "Stack",
     "contact": "Contato"
   },
   "hero": {
-    "coords": "Recife, Pernambuco — 8.05°S 34.88°W",
+    "coords": "Recife, Pernambuco",
     "firstName": "ADONAI",
     "lastName": "CASTRO",
-    "role": "Desenvolvedor de impacto social · Full-stack · Cidadania digital",
-    "lead": "Estudante de escola pública em Pernambuco. Construo plataformas digitais para problemas reais — clima, resíduos, serviços públicos — e busco conexões acadêmicas e profissionais além do Brasil.",
-    "ctaWork": "Ver trabalhos",
-    "ctaContact": "Vamos conversar",
+    "role": "Desenvolvedor Full Stack  Jr | Inovação | Impacto Social",
+    "lead": "Estudante de escola pública em Pernambuco. Construo plataformas digitais para problemas reais e busco conexões acadêmicas e profissionais além do Brasil.",
     "motto": "Raízes locais. Conexões globais.",
     "portraitAlt": "Retrato de Adonai Castro em duotone coral e ciano."
   },
   "work": {
     "kicker": "02 — Trabalho selecionado",
     "title": "Dois sistemas, dois problemas reais",
-    "intro": "Plataformas nascidas de pesquisa, escuta e prazos curtos. Em ambas, fui responsável pelo desenvolvimento e pela coordenação da equipe.",
+    "intro": "Plataformas nascidas de pesquisa e escuta. Em ambas, fui responsável pelo desenvolvimento e pela coordenação da equipe.",
     "nimbus": {
       "name": "Recife Nimbus",
       "tag": "Resiliência climática · Cidadania digital",
-      "summary": "Plataforma de impacto social sobre resiliência climática e cidadania digital, criada como resposta às enchentes e à desigualdade ambiental na Região Metropolitana do Recife.",
+      "summary": "Projeto de impacto social sobre resiliência climática e cidadania digital, criada como resposta às enchentes e à desigualdade ambiental na Região Metropolitana do Recife.",
       "problemTitle": "O problema",
       "problem": "Desigualdade ambiental, racismo ambiental e alagamentos que atingem de forma desigual as comunidades da Região Metropolitana do Recife. A pesquisa feita para a MOSTRACAF 2026 investigou essa desigualdade climática.",
       "builtTitle": "A resposta digital",
       "built": "Desenvolvi e lancei publicamente a plataforma como proposta de resposta aos desafios de alagamento, ligando a pesquisa a uma ferramenta acessível a qualquer pessoa.",
-      "roleText": "Responsável pelo desenvolvimento técnico e pela coordenação da equipe, com o apoio do nosso orientador acadêmico. Organizei atividades e representei o projeto em reuniões com outras instituições.",
+      "roleText": "Responsável pelo desenvolvimento técnico e pela coordenação da equipe, com o apoio do nossa orientadora. Organizei atividades e representei o projeto em reuniões com outras instituições.",
       "status": "No ar",
       "factsTitle": "Percurso",
       "facts": [
         "MOSTRACAF 2026 — pesquisa e apresentação do projeto.",
-        "Festival Ribeirinhos do Rio Jaboatão — apresentação à população de Jaboatão dos Guararapes, com conexão construída com o Instituto Decodifica e a Comissão Ambiental Jaboatão dos Guararapes (CAJG).",
+        "Festival Ribeirinhos do Rio Jaboatão — apresentação à população de Dois Carneiros, comunidade Jaboatão dos Guararapes, com conexão construída com o Instituto Decodifica e a Comissão Ambiental Jaboatão dos Guararapes (CAJG).",
         "32ª Ciência Jovem — apresentação na categoria Ensino Médio, em Caruaru.",
         "Imprensa — entrevistas e reportagens com a Rede Globo e a Rádio Jornal."
       ]
@@ -96,13 +92,13 @@ export const pt = {
       "problemTitle": "O problema",
       "problem": "Descarte inadequado de resíduos e a dificuldade de saber onde fica um ponto de coleta e o que cada um recebe.",
       "builtTitle": "A resposta digital",
-      "built": "Um MVP desenvolvido em duas semanas, durante a seleção da Maratona DevImpacto 2026: encontre o ponto de coleta ideal e o destino certo para cada resíduo.",
+      "built": "Um MVP desenvolvido em duas semanas (prazo de entrega da maratona), durante a seleção da Maratona DevImpacto 2026: encontre o ponto de coleta ideal e o destino certo para cada resíduo.",
       "roleText": "Desenvolvedor e líder da equipe, coordenando a construção do MVP dentro do prazo de duas semanas da seleção.",
       "status": "Ativo",
       "factsTitle": "Percurso",
       "facts": [
         "Classificados para representar a GRE Metropolitana Sul na Maratona DevImpacto.",
-        "Finalistas e 3º lugar entre 16 equipes no Pitch Day, em 30 de outubro de 2026, no CESAR Moinho.",
+        "Finalistas e 3º lugar entre 16 Gerências Regionais de Educação de PE no Pitch Day, em 30 de outubro de 2026, no CESAR Moinho.",
         "REC'n'Play 2026 — convite para apresentar o EcoPE em 13 de novembro de 2026, no CESAR Tiradentes."
       ]
     }
@@ -155,7 +151,7 @@ export const pt = {
       "devimpacto": {
         "date": "30 out 2026",
         "title": "Maratona DevImpacto",
-        "text": "EcoPE em 3º lugar entre 16 equipes finalistas."
+        "text": "EcoPE em 3º lugar entre 16 GREs finalistas."
       },
       "recnplay": {
         "date": "13 nov 2026",
@@ -181,7 +177,7 @@ export const pt = {
       "florescendo": {
         "meta": "2025–2026 · CESAR School",
         "name": "Florescendo Talentos",
-        "text": "Programa de desenvolvimento técnico de 560 horas, parte do TrilhaTec. Minha introdução à programação e ao desenvolvimento web — o ponto de entrada no ecossistema de tecnologia, não o limite da minha formação. Depois, continuei estudando full-stack por conta própria."
+        "text": "Programa de desenvolvimento técnico de 560 horas, parte do TrilhaTec. Minha introdução à programação e ao desenvolvimento web — o ponto de entrada no ecossistema de tecnologia, não o limite da minha formação. Durante a conclusão curso, continuei estudando Typescript e PostgreSQL, frameworks do mercado em conjunto com principios de desenvolvimento de software por conta própria."
       },
       "mostracaf": {
         "meta": "2026 · EREM Prof. Carlos Frederico do Rêgo Maciel",
@@ -191,22 +187,22 @@ export const pt = {
       "devimpacto": {
         "meta": "2026 · Maratona DevImpacto",
         "name": "Maratona DevImpacto",
-        "text": "Desafio de inovação intensivo: um MVP em duas semanas. Desenvolvi o EcoPE e liderei a equipe. Classificados para representar a GRE Metropolitana Sul, chegamos ao Pitch Day entre 16 finalistas e fechamos em 3º lugar."
+        "text": "Desafio de inovação intensivo: um MVP em duas semanas. Desenvolvi o EcoPE e liderei a equipe. Classificados para representar a GRE Metropolitana Sul, chegamos ao Pitch Day entre outras 16 GREs e fechamos em 3º lugar."
       },
       "recnplay": {
         "meta": "13 nov 2026 · CESAR Tiradentes",
         "name": "REC'n'Play 2026",
-        "text": "Convidados após o resultado na Maratona DevImpacto, apresentamos o EcoPE em um dos maiores festivais gratuitos de inovação, tecnologia e criatividade do Brasil."
+        "text": "Convidados após o resultado na Maratona DevImpacto, apresentamos o EcoPE no maior festival gratuito de inovação, tecnologia e criatividade do Brasil o Rec'n'Play."
       },
       "ribeirinhos": {
         "meta": "28 nov 2026 · Jaboatão dos Guararapes",
         "name": "Festival Ribeirinhos do Rio Jaboatão",
-        "text": "Em reuniões com o Instituto Decodifica, ajudei a conectar o Recife Nimbus à Comissão Ambiental Jaboatão dos Guararapes (CAJG). O convite para apresentar o projeto à população levou o trabalho para além da escola, a uma comunidade diretamente afetada por desastres ambientais."
+        "text": "Em reuniões com o Instituto Decodifica, conectamos o Recife Nimbus à Comissão Ambiental Jaboatão dos Guararapes (CAJG) fomos convidados para apresentar o projeto na primeira edição do Festival Ribeirinhos do Rio Jaboatão, levamos o trabalho para além da escola, a uma comunidade diretamente afetada por desastres ambientais."
       },
       "cienciajovem": {
         "meta": "1–3 dez 2026 · Caruaru, PE · Ensino Médio",
         "name": "32ª Ciência Jovem",
-        "text": "O Recife Nimbus foi classificado pela nossa escola para a categoria Ensino Médio e apresentado na 32ª Ciência Jovem, no Armazém da Criatividade, em Caruaru. Organizada pelo Governo de Pernambuco por meio da SECTI-PE e do Espaço Ciência, foi a primeira edição da feira fora da Região Metropolitana do Recife."
+        "text": "O Recife Nimbus se-inscreveu para a 32ª edição do Ciência Jovem no armazém da criatividade em Caruaru, e conseguimos se classificar para a categoria de Ensino Médio. Organizada pelo Governo de Pernambuco por meio da SECTI-PE e do Espaço Ciência, foi a primeira edição da feira fora da Região Metropolitana do Recife."
       },
       "monitoria": {
         "meta": "2026 · Programa Monitoria PE",
@@ -247,7 +243,7 @@ export const pt = {
   "archive": {
     "kicker": "06 — Arquivo",
     "title": "Certificados e documentos",
-    "intro": "Os documentos ficam aqui, fora da página inicial. Dados pessoais sensíveis (CPF, RG, matrícula, endereço) são ocultados nas prévias; nome, evento, datas, carga horária e instituição permanecem visíveis.",
+    "intro": "Os documentos ficam aqui: Prévias de certificados e registros de feiras científicas, apresentações e atividades com a comunidade em Pernambuco.",
     "photosTitle": "Registro fotográfico",
     "certsTitle": "Certificados",
     "items": {
@@ -286,70 +282,14 @@ export const pt = {
     }
   },
   "tech": {
-    "kicker": "07 — Interesses técnicos",
-    "title": "O que eu uso e o que estou aprendendo",
-    "intro": "Uma lista honesta: o que já entreguei, o que estudo agora e o que me interessa.",
-    "groups": [
-      {
-        "name": "Em uso",
-        "items": [
-          {
-            "name": "HTML semântico, SEO e acessibilidade",
-            "note": "HTML 01 (70 h) e HTML Avançado: SEO, Otimização e Acessibilidade Web (70 h)"
-          },
-          {
-            "name": "CSS responsivo (Flexbox e Grid)",
-            "note": "CSS Essencial (70 h) e CSS Avançado: Design Responsivo com Flexbox e Grid (70 h)"
-          },
-          {
-            "name": "JavaScript",
-            "note": "JavaScript 01: Fundamentos (35 h)"
-          },
-          {
-            "name": "Lógica de programação",
-            "note": "Lógica Matemática e de Programação (70 h)"
-          }
-        ]
-      },
-      {
-        "name": "Em estudo",
-        "items": [
-          {
-            "name": "TypeScript",
-            "note": "Estudo independente, depois do Florescendo Talentos"
-          },
-          {
-            "name": "PostgreSQL",
-            "note": "Estudo independente, depois do Florescendo Talentos"
-          },
-          {
-            "name": "Desenvolvimento full-stack moderno",
-            "note": "Foco dos estudos independentes: plataformas digitais e aplicações práticas"
-          }
-        ]
-      },
-      {
-        "name": "Interesses",
-        "items": [
-          {
-            "name": "Serviços públicos digitais",
-            "note": "Motivação desde o 1º ano do ensino médio: tecnologia a serviço de pessoas esquecidas"
-          },
-          {
-            "name": "Resiliência climática",
-            "note": "Recife Nimbus: alagamentos e desigualdade ambiental na Região Metropolitana do Recife"
-          },
-          {
-            "name": "Plataformas seguras e escaláveis",
-            "note": "Missão: conectar recursos a quem precisa"
-          },
-          {
-            "name": "Educação e inclusão",
-            "note": "Monitoria PE: cerca de 34 estudantes apoiados em matemática"
-          }
-        ]
-      }
-    ]
+    "kicker": "07 — Tecnologias",
+    "title": "Minha stack",
+    "intro": "Linguagens e ferramentas que uso nos meus projetos e continuo explorando, da interface à publicação.",
+    "groups": {
+      "frontend": "Frontend e estilização",
+      "backend": "Backend e banco de dados",
+      "tools": "DevOps e ferramentas"
+    }
   },
   "contact": {
     "kicker": "08 — Contato",
@@ -362,29 +302,32 @@ export const pt = {
     "legacy": "Quero medir meu legado pelo número de vidas que realmente melhoraram por algo que eu ajudei a criar — e mostrar a outros jovens de escola pública que também podem participar da inovação."
   },
   "photos": {
+    "nimbusPlataforma": "Página inicial do Recife Nimbus, com uma apresentação do projeto de monitoramento de alagamentos.",
     "nimbusApresentacao": "Apresentação do Recife Nimbus na MOSTRACAF",
     "nimbusEquipe": "Equipe do Recife Nimbus na MOSTRACAF",
     "adonaiMostracaf": "Adonai na MOSTRACAF",
-    "ribeirinhos01": "Adonai no Festival Ribeirinhos do Rio Jaboatão",
+    "ribeirinhos01": "Adonai e Luan junto ao pôster do Recife Nimbus no Festival Ribeirinhos do Rio Jaboatão",
     "ribeirinhosLuan": "Adonai e Luan no Festival Ribeirinhos do Rio Jaboatão",
     "ribeirinhosAmbiente": "O ambiente do Festival Ribeirinhos do Rio Jaboatão",
     "globo": "Entrevista com a Rede Globo",
+    "ecopePlataforma": "Interface do EcoPE com busca por endereço, filtro por material e mapa.",
     "devimpactoApresentando": "Adonai apresentando o EcoPE na Maratona DevImpacto",
-    "devimpactoEquipe": "Equipe EcoPE, 3º lugar na Maratona DevImpacto",
+    "devimpactoEquipe": "Equipe do EcoPE com os prêmios de 3º lugar no Pitch Day da Maratona DevImpacto",
     "devimpactoPodio": "Pódio da Maratona DevImpacto",
     "recnplayEquipe": "Equipe EcoPE no REC'n'Play",
     "recnplayAmbiente": "O ambiente do REC'n'Play",
-    "adonaiRecnplay": "Adonai no REC'n'Play",
+    "adonaiRecnplay": "Adonai segurando o troféu da Maratona DevImpacto no REC'n'Play",
     "expotecEquipe": "Equipe na EXPOTEC Camaragibe",
     "expotecPodio": "Premiação do Ensino Médio na EXPOTEC Camaragibe",
     "monitoria01": "Monitoria de matemática, 1",
     "monitoria02": "Monitoria de matemática, 2",
     "monitoria03": "Monitoria de matemática, 3",
     "cienciaJovemEquipe": "Equipe do Recife Nimbus no estande da 32ª Ciência Jovem",
-    "cienciaJovemBandeiras": "Representantes do Recife Nimbus com bandeiras na 32ª Ciência Jovem",
+    "cienciaJovemBandeiras": "Representantes do Recife Nimbus com bandeiras de Camaragibe na 32ª Ciência Jovem",
     "cienciaJovemPortoDigital": "Integrantes da equipe do Recife Nimbus em frente ao Porto Digital"
   },
   "photoInfo": {
+    "nimbusPlataforma": "Recife Nimbus · Monitoramento de alagamentos e comunidade",
     "nimbusApresentacao": "MOSTRACAF 2026 · EREM Carlos Frederico do Rêgo Maciel",
     "nimbusEquipe": "MOSTRACAF 2026 · EREM Carlos Frederico do Rêgo Maciel",
     "adonaiMostracaf": "MOSTRACAF 2026 · apresentando o Recife Nimbus",
@@ -392,8 +335,9 @@ export const pt = {
     "ribeirinhosLuan": "Festival Ribeirinhos · 28 nov 2026 · Dois Carneiros, Jaboatão",
     "ribeirinhosAmbiente": "Festival Ribeirinhos · 28 nov 2026 · Dois Carneiros, Jaboatão",
     "globo": "Imprensa · Rede Globo · sobre o Recife Nimbus",
+    "ecopePlataforma": "Tela inicial da plataforma de pontos de coleta do EcoPE",
     "devimpactoApresentando": "Pitch Day · 30 out 2026 · CESAR Moinho",
-    "devimpactoEquipe": "Pitch Day · 30 out 2026 · 3º lugar entre 16 equipes",
+    "devimpactoEquipe": "Pitch Day · 30 out 2026 · 3º lugar entre 16 GREs",
     "devimpactoPodio": "Pitch Day · 30 out 2026 · EcoPE em 3º (GRE Metropolitana Sul)",
     "recnplayEquipe": "REC'n'Play · 13 nov 2026 · CESAR Tiradentes",
     "recnplayAmbiente": "REC'n'Play · 13 nov 2026 · CESAR Tiradentes",
@@ -413,7 +357,7 @@ export const pt = {
       "info": "Florescendo Talentos · CESAR School / TrilhaTec"
     },
     "place": {
-      "label": "lugar entre 16 equipes",
+      "label": "lugar entre 16 GREs",
       "value": "3º / 16",
       "info": "EcoPE no Pitch Day da Maratona DevImpacto · 30 out 2026"
     },
