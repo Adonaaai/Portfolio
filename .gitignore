@@ -1,0 +1,14 @@
+# Generated, reproducible output and local dependencies
+dist/
+.dist-build-*/
+node_modules/
+
+# Originals and local working notes are private; publish only curated assets.
+assets/source/
+docs/DESIGN_RESEARCH.md
+writing-block.md
+deep_research_report_*.md
+
+.env
+.env.*
+.DS_Store
