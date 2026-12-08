@@ -48,8 +48,9 @@ function head(ctx, { title, description, structuredData }) {
       ...Object.entries(social).map(([property, content]) => h('meta', { property, content })),
       ...Object.entries(card).map(([name, content]) => h('meta', { name, content }))
     ] : [h('meta', { name: 'robots', content: 'noindex, follow' })]),
-    h('link', { rel: 'icon', href: asset('brand/favicon.svg'), type: 'image/svg+xml' }),
-    h('link', { rel: 'apple-touch-icon', href: asset('brand/apple-touch-icon.png') }),
+    h('link', { rel: 'icon', href: asset('brand/favicon.svg'), type: 'image/svg+xml', sizes: 'any' }),
+    h('link', { rel: 'icon', href: asset('brand/icon-192.png'), type: 'image/png', sizes: '192x192' }),
+    h('link', { rel: 'apple-touch-icon', href: asset('brand/apple-touch-icon.png'), sizes: '180x180' }),
     h('link', { rel: 'manifest', href: asset('brand/site.webmanifest') }),
     ...latinFonts.map((name) => h('link', {
       rel: 'preload', as: 'font', href: asset(`fonts/${name}.woff2`), type: 'font/woff2', crossorigin: true
@@ -86,7 +87,7 @@ function navigation({ lang, routeKey, routeHref, t }) {
 export function layout(ctx, meta, content) {
   const { lang, routeKey, t } = ctx;
   return `${layoutTemplate({
-    ...navigation(ctx), locale: languages[lang], lang, routeKey, site,
+    ...navigation(ctx), brandLogo: ctx.asset('brand/logo.svg'), locale: languages[lang], lang, routeKey, site,
     ui: t('ui'), head: head(ctx, meta), content, dialogs: dialogs(ctx)
   })}\n`;
 }
